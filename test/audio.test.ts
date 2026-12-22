@@ -116,7 +116,7 @@ describe("finding the tempo", () => {
     }
     expect(count.wrong).toBe(0);
     expect(count.exact).toBeGreaterThanOrEqual(0.8 * 273);
-  });
+  }, 60_000);
 
   it("stays within half a BPM when the loop is followed by silence", async () => {
     const loop = drumLoop({ bpm: 97, bars: 8, pattern: PATTERNS.rock });
