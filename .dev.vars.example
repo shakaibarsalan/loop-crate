@@ -1,0 +1,2 @@
+# Copy to .dev.vars. Uploading and deleting need this key; listening doesn't.
+UPLOAD_KEY=local-key
